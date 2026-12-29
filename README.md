@@ -3,7 +3,7 @@
 > *Boas-vindas à República de Catai.*  
 > **What is an economy for?**
 
-**[Play Online in Your Browser →]((https://125090904m-sketch.github.io/republica-de-catai/))** *(Offline-ready single HTML · Desktop & Mobile · EN / 中文)*
+**[Play Online in Your Browser →][(https://125090904m-sketch.github.io/republica-de-catai/)]** *(Offline-ready single HTML · Desktop & Mobile · EN / 中文)*
 
 ---
 
